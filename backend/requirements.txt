@@ -1,0 +1,38 @@
+# --- Web Framework & Server ---
+fastapi
+uvicorn[standard]
+
+# --- Config & Env ---
+pydantic
+pydantic-settings
+python-dotenv
+
+# --- Database ---
+sqlalchemy
+alembic
+
+# --- File Uploads & Parsing ---
+python-multipart
+PyMuPDF
+docx2txt
+textract
+
+# --- Data Science & AI ---
+numpy
+scikit-learn
+openai
+sentence-transformers
+
+# --- Scheduling & Emails ---
+google-auth
+google-auth-oauthlib
+google-api-python-client
+ics==0.7   # if fails, replace with git+https://github.com/ics-py/ics-py.git
+
+# --- Utilities ---
+tenacity
+httpx
+requests
+
+# --- Testing ---
+pytest
